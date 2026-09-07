@@ -1,18 +1,17 @@
 # Hi, I'm Avinash
 
 
-I am currently a Google Summer of Code 2026 contributor with Alaska. Currently focused on high-performance full-stack applications,
-distributed computing, and cloud-native ecosystem.
+I’m currently an LFX Mentorship 2026 mentee with CNCF-Volcano and previously completed my Google Summer of Code 2026 with Alaska. Currently focused on high-performance full-stack applications,
+distributed computing, and cloud-native infra.
 
 ### Google Summer of Code – Alaska 
-* Built a native Julia runtime for Concore with safe wire-format parsing, config/params loading, sync handling, and
-FileBackend as the default protocol path.
-* Added wire-compatible File, Mmap, and optional ZMQ backends, enabling Julia nodes to interoperate with existing
-Python and C++ workflows.
-* Added Julia demos, Docker runtime support, Docker generation, and a mixed Python–Julia container study for
-validating real multi-language Concore workflows.
-* Built reproducible benchmark scripts for Julia/Python and backend comparisons, measuring MmapBackend at 7.47x
-and ZMQBackend at 18.05x the FileBackend round-trip rate, with Julia wire parsing 3.20x faster than Python
+* Built native Julia support for Concore, including safe wire-format parsing, File, Mmap, and optional ZMQ backends, Docker workflows, and interoperability with Python, C++, MATLAB, and Verilog.
+* Developed reproducible benchmarks over 5,000 round trips, measuring Mmap at 7.47x and ZMQ at 18.05x the FileBackend rate, while Julia wire parsing reached 279K ops/s, 3.20x faster than Python in the recorded tests.
+
+
+###  The Linux Foundation – CNCF Volcano
+* Building a reusable Kind-based E2E suite for Kthena’s KV-cache-aware router, validating the full path across mock LLM backends, ZMQ cache events, Redis ownership state, prompt matching, and backend selection.
+* Developing deterministic fixtures, cache lifecycle scenarios, isolated cleanup, focused test commands, and CI diagnostics for router, Redis, ZMQ, and backend failures.
 
 ### Open Source Track Record
 I contribute heavily to strictly maintained, large-scale codebases:
