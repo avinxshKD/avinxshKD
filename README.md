@@ -32,6 +32,7 @@ I contribute heavily to strictly maintained, large-scale codebases:
 * **1st Place, Hack the Future 2025:** Engineered a custom AI scheduling algorithm to reduce calendar conflicts by 80%.
 * **Best Innovation, CodeSprint AI Challenge:** Architected a real-time collaborative IDE featuring WebSockets and an AI auditor.
 * **Open Source Milestone:** Surpassed 150+ merged PRs across strictly maintained global ecosystems.
+* Became an ambassador for GMI Cloud and Factory AI.
   
 ### Links
 * **Portfolio** -> [avinash.dev]()
